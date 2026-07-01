@@ -1,0 +1,18 @@
+{
+  "classes": [
+    "person",
+    "wall",
+    "pole",
+    "vehicle",
+    "stairs",
+    "animal"
+  ],
+  "classIds": {
+    "person": 0,
+    "wall": 1,
+    "pole": 2,
+    "vehicle": 3,
+    "stairs": 4,
+    "animal": 5
+  }
+}
